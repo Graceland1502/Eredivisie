@@ -123,6 +123,18 @@ except Exception as e:
     print(f"  API fout: {e}")
     live_stand,wedstrijden,api_ok=[],[],False
 
+# ── Vingerafdruk van gespeelde wedstrijden ───────────────────────
+# De workflow slaat de Excel alleen op als dit bestand verandert,
+# dus alleen als er nieuwe uitslagen zijn. Bij een API-fout blijft
+# het oude bestand staan en wordt er niets opgeslagen.
+if api_ok:
+    regels=sorted(
+        f'{m["id"]} {m["homeTeam"]["name"]} - {m["awayTeam"]["name"]} '
+        f'{m["score"]["fullTime"]["home"]}-{m["score"]["fullTime"]["away"]}'
+        for m in wedstrijden)
+    with open("gespeelde_wedstrijden.txt","w",encoding="utf-8") as f:
+        f.write("\n".join(regels)+"\n")
+
 wb=Workbook()
 bij=datetime.now().strftime("%-d %B %Y om %H:%M")
 
