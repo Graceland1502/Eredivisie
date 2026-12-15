@@ -1,5 +1,5 @@
 {
- "laatste_wedstrijd": "",
+ "laatste_wedstrijd": "2026-12-13T19:00:00Z",
  "stand": [
   {
    "pos": 1,
@@ -12,8 +12,14 @@
    "voor": 54,
    "tgn": 18,
    "ds": 36,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/674.png",
+   "vorm": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "W"
+   ]
   },
   {
    "pos": 2,
@@ -26,8 +32,14 @@
    "voor": 42,
    "tgn": 17,
    "ds": 25,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/678.png",
+   "vorm": [
+    "G",
+    "W",
+    "G",
+    "W",
+    "W"
+   ]
   },
   {
    "pos": 3,
@@ -40,8 +52,14 @@
    "voor": 34,
    "tgn": 19,
    "ds": 15,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/673.png",
+   "vorm": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "W"
+   ]
   },
   {
    "pos": 4,
@@ -54,8 +72,14 @@
    "voor": 35,
    "tgn": 16,
    "ds": 19,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/666.png",
+   "vorm": [
+    "W",
+    "G",
+    "W",
+    "W",
+    "V"
+   ]
   },
   {
    "pos": 5,
@@ -68,8 +92,14 @@
    "voor": 31,
    "tgn": 21,
    "ds": 10,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/682.png",
+   "vorm": [
+    "W",
+    "W",
+    "G",
+    "V",
+    "V"
+   ]
   },
   {
    "pos": 6,
@@ -82,8 +112,14 @@
    "voor": 44,
    "tgn": 28,
    "ds": 16,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/675.png",
+   "vorm": [
+    "V",
+    "V",
+    "G",
+    "V",
+    "V"
+   ]
   },
   {
    "pos": 7,
@@ -96,8 +132,14 @@
    "voor": 22,
    "tgn": 23,
    "ds": -1,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/1920.png",
+   "vorm": [
+    "G",
+    "W",
+    "V",
+    "G",
+    "V"
+   ]
   },
   {
    "pos": 8,
@@ -110,8 +152,14 @@
    "voor": 38,
    "tgn": 38,
    "ds": 0,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/677.png",
+   "vorm": [
+    "V",
+    "V",
+    "G",
+    "G",
+    "W"
+   ]
   },
   {
    "pos": 9,
@@ -124,8 +172,14 @@
    "voor": 25,
    "tgn": 26,
    "ds": -1,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/1915.png",
+   "vorm": [
+    "W",
+    "V",
+    "V",
+    "W",
+    "W"
+   ]
   },
   {
    "pos": 10,
@@ -138,8 +192,14 @@
    "voor": 22,
    "tgn": 31,
    "ds": -9,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/670.png",
+   "vorm": [
+    "V",
+    "V",
+    "W",
+    "W",
+    "W"
+   ]
   },
   {
    "pos": 11,
@@ -152,8 +212,14 @@
    "voor": 27,
    "tgn": 37,
    "ds": -10,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/718.png",
+   "vorm": [
+    "W",
+    "V",
+    "V",
+    "W",
+    "V"
+   ]
   },
   {
    "pos": 12,
@@ -166,8 +232,14 @@
    "voor": 32,
    "tgn": 35,
    "ds": -3,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/1909.png",
+   "vorm": [
+    "V",
+    "W",
+    "G",
+    "V",
+    "V"
+   ]
   },
   {
    "pos": 13,
@@ -180,8 +252,14 @@
    "voor": 28,
    "tgn": 44,
    "ds": -16,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/676.png",
+   "vorm": [
+    "V",
+    "V",
+    "W",
+    "V",
+    "W"
+   ]
   },
   {
    "pos": 14,
@@ -194,8 +272,14 @@
    "voor": 17,
    "tgn": 28,
    "ds": -11,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/684.png",
+   "vorm": [
+    "G",
+    "W",
+    "G",
+    "G",
+    "V"
+   ]
   },
   {
    "pos": 15,
@@ -208,8 +292,14 @@
    "voor": 24,
    "tgn": 39,
    "ds": -15,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/6806.png",
+   "vorm": [
+    "W",
+    "V",
+    "V",
+    "G",
+    "V"
+   ]
   },
   {
    "pos": 16,
@@ -222,8 +312,14 @@
    "voor": 21,
    "tgn": 34,
    "ds": -13,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/1912.png",
+   "vorm": [
+    "G",
+    "V",
+    "V",
+    "G",
+    "V"
+   ]
   },
   {
    "pos": 17,
@@ -236,8 +332,14 @@
    "voor": 19,
    "tgn": 32,
    "ds": -13,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/680.png",
+   "vorm": [
+    "V",
+    "W",
+    "V",
+    "V",
+    "G"
+   ]
   },
   {
    "pos": 18,
@@ -250,8 +352,14 @@
    "voor": 14,
    "tgn": 43,
    "ds": -29,
-   "logo": "",
-   "vorm": []
+   "logo": "https://crests.football-data.org/672.png",
+   "vorm": [
+    "G",
+    "V",
+    "G",
+    "W",
+    "G"
+   ]
   }
  ]
 }
