@@ -1,0 +1,142 @@
+558214 SC Cambuur-Leeuwarden - SBV Excelsior 0-4
+558215 NEC - Telstar 1963 1-2
+558216 Go Ahead Eagles - Willem II Tilburg 4-1
+558217 PSV - Fortuna Sittard 2-2
+558218 AZ - ADO Den Haag 2-0
+558219 Sparta Rotterdam - Feyenoord Rotterdam 0-1
+558220 FC Groningen - FC Utrecht 2-1
+558221 PEC Zwolle - AFC Ajax 0-2
+558222 SC Heerenveen - FC Twente '65 1-0
+558223 Telstar 1963 - Sparta Rotterdam 1-3
+558224 Willem II Tilburg - NEC 1-4
+558225 FC Utrecht - AZ 1-4
+558226 SBV Excelsior - PSV 1-2
+558227 Fortuna Sittard - SC Cambuur-Leeuwarden 3-1
+558228 ADO Den Haag - FC Groningen 1-4
+558229 Feyenoord Rotterdam - Go Ahead Eagles 2-2
+558230 FC Twente '65 - PEC Zwolle 3-1
+558231 AFC Ajax - SC Heerenveen 2-2
+558232 Fortuna Sittard - AZ 0-2
+558233 NEC - SBV Excelsior 2-2
+558234 Sparta Rotterdam - FC Utrecht 3-3
+558235 SC Heerenveen - PEC Zwolle 0-2
+558236 Go Ahead Eagles - ADO Den Haag 3-1
+558237 PSV - FC Groningen 5-1
+558238 SC Cambuur-Leeuwarden - Feyenoord Rotterdam 2-5
+558239 FC Twente '65 - Telstar 1963 1-0
+558240 AFC Ajax - Willem II Tilburg 5-1
+558241 FC Groningen - Fortuna Sittard 2-3
+558242 SBV Excelsior - Sparta Rotterdam 2-1
+558243 AZ - Go Ahead Eagles 5-2
+558244 PEC Zwolle - NEC 1-3
+558245 FC Utrecht - PSV 1-6
+558246 Willem II Tilburg - SC Heerenveen 2-2
+558247 Feyenoord Rotterdam - ADO Den Haag 2-2
+558248 Telstar 1963 - AFC Ajax 0-4
+558249 SC Cambuur-Leeuwarden - FC Twente '65 1-4
+558250 Sparta Rotterdam - PEC Zwolle 2-2
+558251 NEC - Feyenoord Rotterdam 1-3
+558252 FC Utrecht - Go Ahead Eagles 3-3
+558253 AFC Ajax - PSV 1-3
+558254 Willem II Tilburg - SBV Excelsior 0-3
+558255 FC Groningen - FC Twente '65 2-2
+558256 SC Heerenveen - AZ 2-3
+558257 Telstar 1963 - SC Cambuur-Leeuwarden 2-2
+558258 ADO Den Haag - Fortuna Sittard 2-3
+558801 AFC Ajax - SC Cambuur-Leeuwarden 2-1
+558802 PEC Zwolle - SBV Excelsior 0-2
+558803 FC Groningen - Feyenoord Rotterdam 6-5
+558804 FC Utrecht - Fortuna Sittard 1-0
+558805 PSV - Telstar 1963 4-1
+558806 Willem II Tilburg - ADO Den Haag 0-0
+558807 AZ - NEC 0-1
+558809 SC Heerenveen - Go Ahead Eagles 3-0
+558811 AFC Ajax - FC Utrecht 4-0
+558812 Telstar 1963 - FC Groningen 1-1
+558813 Fortuna Sittard - PEC Zwolle 0-0
+558814 AZ - PSV 1-2
+558815 SC Heerenveen - SC Cambuur-Leeuwarden 2-1
+558816 Willem II Tilburg - Feyenoord Rotterdam 1-0
+558817 Sparta Rotterdam - NEC 0-3
+558818 Go Ahead Eagles - FC Twente '65 3-2
+558819 SC Cambuur-Leeuwarden - Sparta Rotterdam 2-2
+558820 FC Groningen - Willem II Tilburg 1-1
+558821 Fortuna Sittard - SC Heerenveen 1-2
+558822 NEC - FC Twente '65 0-1
+558823 PEC Zwolle - AZ 1-1
+558824 Feyenoord Rotterdam - AFC Ajax 1-1
+558825 SBV Excelsior - Telstar 1963 1-0
+558826 PSV - Go Ahead Eagles 4-0
+558827 ADO Den Haag - FC Utrecht 3-4
+558828 FC Twente '65 - Willem II Tilburg 2-1
+558829 Go Ahead Eagles - Fortuna Sittard 0-1
+558830 Sparta Rotterdam - AZ 1-5
+558831 Feyenoord Rotterdam - SBV Excelsior 2-3
+558832 Telstar 1963 - PEC Zwolle 1-3
+558833 NEC - PSV 1-4
+558834 FC Groningen - SC Heerenveen 1-3
+558835 FC Utrecht - SC Cambuur-Leeuwarden 2-3
+558836 AFC Ajax - ADO Den Haag 3-0
+558837 AZ - FC Groningen 4-3
+558838 FC Utrecht - NEC 2-3
+558839 FC Twente '65 - AFC Ajax 2-2
+558840 SC Heerenveen - Feyenoord Rotterdam 5-3
+558841 ADO Den Haag - Sparta Rotterdam 3-1
+558842 SC Cambuur-Leeuwarden - PSV 2-5
+558843 SBV Excelsior - Go Ahead Eagles 0-1
+558844 Fortuna Sittard - Telstar 1963 2-2
+558845 Willem II Tilburg - PEC Zwolle 1-1
+558846 FC Groningen - Sparta Rotterdam 2-3
+558847 SBV Excelsior - FC Twente '65 0-9
+558848 Telstar 1963 - FC Utrecht 4-2
+558849 PEC Zwolle - ADO Den Haag 1-0
+558850 SC Cambuur-Leeuwarden - Go Ahead Eagles 4-0
+558851 AFC Ajax - AZ 1-0
+558852 SC Heerenveen - NEC 1-0
+558853 PSV - Willem II Tilburg 7-0
+558854 Feyenoord Rotterdam - Fortuna Sittard 1-1
+558855 AZ - FC Twente '65 0-2
+558856 Sparta Rotterdam - AFC Ajax 1-2
+558857 NEC - FC Groningen 2-2
+558858 PSV - Feyenoord Rotterdam 1-1
+558859 Fortuna Sittard - SBV Excelsior 1-0
+558860 ADO Den Haag - SC Heerenveen 2-3
+558861 Willem II Tilburg - SC Cambuur-Leeuwarden 1-6
+558862 FC Utrecht - PEC Zwolle 1-1
+558863 Go Ahead Eagles - Telstar 1963 3-2
+558864 FC Groningen - AFC Ajax 2-5
+558865 SC Cambuur-Leeuwarden - AZ 2-2
+558866 FC Twente '65 - FC Utrecht 1-2
+558867 PEC Zwolle - Go Ahead Eagles 4-1
+558868 Sparta Rotterdam - Willem II Tilburg 3-2
+558869 Telstar 1963 - Feyenoord Rotterdam 3-4
+558870 NEC - Fortuna Sittard 2-2
+558871 ADO Den Haag - PSV 2-1
+558872 SC Heerenveen - SBV Excelsior 4-0
+558873 SBV Excelsior - FC Groningen 1-5
+558874 PEC Zwolle - SC Cambuur-Leeuwarden 0-1
+558875 Telstar 1963 - ADO Den Haag 2-2
+558876 FC Utrecht - Willem II Tilburg 3-1
+558877 Fortuna Sittard - FC Twente '65 1-1
+558878 AFC Ajax - NEC 1-1
+558879 Feyenoord Rotterdam - AZ 2-0
+558880 Go Ahead Eagles - Sparta Rotterdam 3-3
+558881 PSV - SC Heerenveen 2-0
+558882 FC Twente '65 - PSV 3-2
+558883 NEC - Go Ahead Eagles 1-1
+558884 AZ - Telstar 1963 1-0
+558885 Feyenoord Rotterdam - FC Utrecht 5-0
+558886 Willem II Tilburg - Fortuna Sittard 0-1
+558887 AFC Ajax - SBV Excelsior 2-2
+558888 FC Groningen - PEC Zwolle 3-0
+558889 ADO Den Haag - SC Cambuur-Leeuwarden 1-1
+558890 Sparta Rotterdam - SC Heerenveen 0-4
+558891 PEC Zwolle - Feyenoord Rotterdam 0-7
+558892 SC Cambuur-Leeuwarden - NEC 3-0
+558893 PSV - Sparta Rotterdam 4-1
+558894 SBV Excelsior - FC Utrecht 1-2
+558895 SC Heerenveen - Telstar 1963 0-0
+558896 Fortuna Sittard - AFC Ajax 1-5
+558897 Go Ahead Eagles - FC Groningen 1-1
+558898 FC Twente '65 - ADO Den Haag 2-0
+558899 AZ - Willem II Tilburg 1-1
