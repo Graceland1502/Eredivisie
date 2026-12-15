@@ -37,13 +37,13 @@ jobs:
 
       - name: Excel opslaan als er nieuwe uitslagen zijn
         run: |
-          if [ -z "$(git status --porcelain gespeelde_wedstrijden.txt)" ]; then
+          if [ -z "$(git status --porcelain gespeelde_wedstrijden.txt stand.json)" ]; then
             echo "Geen nieuwe wedstrijden gespeeld, niets opgeslagen."
             exit 0
           fi
           git config user.name "Eredivisie Bot"
           git config user.email "bot@github.com"
-          git add Eredivisie_Live.xlsx gespeelde_wedstrijden.txt
+          git add Eredivisie_Live.xlsx gespeelde_wedstrijden.txt stand.json
           git commit -m "Eredivisie bijgewerkt $(date '+%d-%m-%Y %H:%M')"
           git pull --rebase
           git push

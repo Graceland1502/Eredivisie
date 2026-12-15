@@ -5,21 +5,134 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Eredivisie Live Download</title>
 <style>
-  body { font-family: Arial, sans-serif; background: #0f0f1a; color: #f0ebe4; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; }
-  .card { background: #16213e; border: 3px solid #E87722; border-radius: 12px; padding: 3rem; text-align: center; max-width: 420px; }
-  h1 { font-size: 2rem; color: #E87722; margin: 0 0 0.5rem; }
-  p { color: #aaa; font-size: 0.9rem; margin: 0 0 2rem; line-height: 1.6; }
-  a.btn { display: inline-block; background: #E87722; color: #000; font-weight: bold; font-size: 1.1rem; padding: 1rem 2rem; border-radius: 6px; text-decoration: none; }
+  * { box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; background: #0f0f1a; color: #f0ebe4; margin: 0; padding: 1.5rem 1rem 3rem; }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; }
+  h1 { font-size: 1.8rem; color: #E87722; margin: 0; }
+  .sub { color: #aaa; font-size: 0.85rem; margin: 0.25rem 0 0; }
+  a.btn { display: inline-block; background: #E87722; color: #000; font-weight: bold; font-size: 0.95rem; padding: 0.7rem 1.2rem; border-radius: 6px; text-decoration: none; white-space: nowrap; }
   a.btn:hover { background: #d06010; }
-  .upd { margin-top: 1.5rem; font-size: 0.75rem; color: #555; }
+  .card { background: #16213e; border: 2px solid #E87722; border-radius: 12px; overflow: hidden; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+  th { background: #0d1b2a; color: #E87722; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.03em; padding: 0.6rem 0.4rem; text-align: center; }
+  td { padding: 0.55rem 0.4rem; text-align: center; border-top: 1px solid #22305a; }
+  th.club, td.club { text-align: left; }
+  td.club { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 0; width: 40%; }
+  td.club img { width: 20px; height: 20px; object-fit: contain; vertical-align: middle; margin-right: 0.45rem; }
+  td.pos { font-weight: bold; border-left: 4px solid transparent; width: 2.5rem; }
+  td.pnt { font-weight: bold; color: #E87722; font-size: 1rem; }
+  .plus { color: #6fcf8a; } .min { color: #f08080; }
+  tr.kampioen td.pos { border-left-color: #f5c542; }
+  tr.europa td.pos { border-left-color: #4a9eff; }
+  tr.degradatie td.pos { border-left-color: #e05555; }
+  .vorm span { display: inline-block; width: 18px; height: 18px; line-height: 18px; border-radius: 3px; font-size: 0.65rem; font-weight: bold; color: #000; margin: 0 1px; }
+  .vorm .W { background: #6fcf8a; } .vorm .G { background: #f5c542; } .vorm .V { background: #f08080; }
+  .legenda { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; padding: 0.75rem 1rem; font-size: 0.75rem; color: #aaa; border-top: 1px solid #22305a; }
+  .legenda i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 0.35rem; vertical-align: -1px; }
+  .melding { padding: 2rem 1rem; text-align: center; color: #aaa; }
+  .upd { margin-top: 1rem; font-size: 0.75rem; color: #777; text-align: center; line-height: 1.6; }
+  @media (max-width: 600px) {
+    .smal-weg { display: none; }
+    table { font-size: 0.85rem; }
+    h1 { font-size: 1.5rem; }
+  }
 </style>
 </head>
 <body>
-<div class="card">
-  <h1>⚽ Eredivisie</h1>
-  <p>Automatisch bijgewerkt zodra er nieuwe uitslagen zijn, met de nieuwste stand en alle onderlinge uitslagen.</p>
-  <a class="btn" href="Eredivisie_Live.xlsx" download>⬇ Download Excel</a>
-  <p class="upd">Doordeweeks elke ochtend gecontroleerd, in het weekend elke 6 uur</p>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>⚽ Eredivisie</h1>
+      <p class="sub" id="sub">Actuele stand</p>
+    </div>
+    <a class="btn" href="Eredivisie_Live.xlsx" download>⬇ Download Excel</a>
+  </header>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th class="club">Club</th>
+          <th title="Gespeeld">G</th>
+          <th title="Gewonnen">W</th>
+          <th title="Gelijk">GL</th>
+          <th title="Verloren">V</th>
+          <th class="smal-weg" title="Doelpunten voor en tegen">Doelp.</th>
+          <th title="Doelsaldo">+/-</th>
+          <th title="Punten">Pnt</th>
+          <th class="smal-weg vorm-kop" title="Laatste 5 wedstrijden, meest recente rechts">Vorm</th>
+        </tr>
+      </thead>
+      <tbody id="stand">
+        <tr><td colspan="10" class="melding">Stand laden…</td></tr>
+      </tbody>
+    </table>
+    <div class="legenda">
+      <span><i style="background:#f5c542"></i>Kampioen</span>
+      <span><i style="background:#4a9eff"></i>Europees voetbal / play-offs</span>
+      <span><i style="background:#e05555"></i>Degradatie</span>
+    </div>
+  </div>
+
+  <p class="upd">
+    Automatisch bijgewerkt zodra er nieuwe uitslagen zijn.<br>
+    Doordeweeks elke ochtend gecontroleerd, in het weekend elke 6 uur.<br>
+    In de Excel staan ook alle onderlinge uitslagen en eerdere seizoenen.
+  </p>
 </div>
+
+<script>
+  function el(tag, attrs, text) {
+    const e = document.createElement(tag);
+    for (const k in attrs || {}) e.setAttribute(k, attrs[k]);
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  fetch("stand.json", { cache: "no-cache" })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(data => {
+      const body = document.getElementById("stand");
+      body.textContent = "";
+      const n = data.stand.length;
+      const heeftVorm = data.stand.some(t => t.vorm && t.vorm.length);
+      if (!heeftVorm) document.querySelectorAll(".vorm-kop").forEach(th => th.style.display = "none");
+
+      data.stand.forEach(t => {
+        const klasse = t.pos === 1 ? "kampioen" : t.pos <= 6 ? "europa" : t.pos >= n - 1 ? "degradatie" : "";
+        const tr = el("tr", klasse ? { class: klasse } : {});
+        tr.append(el("td", { class: "pos" }, t.pos));
+
+        const club = el("td", { class: "club", title: t.naam });
+        if (t.logo) club.append(el("img", { src: t.logo, alt: "", loading: "lazy" }));
+        club.append(document.createTextNode(t.naam));
+        tr.append(club);
+
+        tr.append(el("td", {}, t.g), el("td", {}, t.w), el("td", {}, t.gl), el("td", {}, t.v));
+        tr.append(el("td", { class: "smal-weg" }, t.voor + "-" + t.tgn));
+        tr.append(el("td", { class: t.ds > 0 ? "plus" : t.ds < 0 ? "min" : "" }, (t.ds > 0 ? "+" : "") + t.ds));
+        tr.append(el("td", { class: "pnt" }, t.pnt));
+
+        if (heeftVorm) {
+          const vorm = el("td", { class: "vorm smal-weg" });
+          (t.vorm || []).forEach(v => vorm.append(el("span", { class: v }, v)));
+          tr.append(vorm);
+        }
+        body.append(tr);
+      });
+
+      if (data.laatste_wedstrijd) {
+        const d = new Date(data.laatste_wedstrijd);
+        document.getElementById("sub").textContent =
+          "Stand na de wedstrijden t/m " + d.toLocaleDateString("nl-NL", { weekday: "long", day: "numeric", month: "long" });
+      }
+    })
+    .catch(() => {
+      document.getElementById("stand").innerHTML =
+        '<tr><td colspan="10" class="melding">De stand kon niet worden geladen. Download de Excel voor de stand.</td></tr>';
+    });
+</script>
 </body>
 </html>
