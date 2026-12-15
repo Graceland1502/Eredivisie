@@ -2,8 +2,15 @@ name: Eredivisie Excel bijwerken
 
 on:
   schedule:
-    - cron: '0 7 * * *'   # elke nacht om 07:00 UTC (09:00 Nederlandse tijd)
-  workflow_dispatch:        # ook handmatig te starten via GitHub
+    # Tijden in UTC. Nederlandse tijd = UTC +1 (winter) of +2 (zomer).
+    - cron: '0 7 * * 1-5'          # ma t/m vr: 1x per dag, 08:00 (winter) / 09:00 (zomer)
+    - cron: '0 1,7,13,19 * * 0,6'  # za en zo: elke 6 uur, 02/08/14/20 uur (winter)
+  workflow_dispatch:                # ook handmatig te starten via GitHub
+
+# Nooit twee runs tegelijk, zodat ze elkaar niet in de weg zitten bij het opslaan
+concurrency:
+  group: eredivisie-update
+  cancel-in-progress: false
 
 jobs:
   update:
@@ -28,10 +35,15 @@ jobs:
           API_KEY: ${{ secrets.FOOTBALL_API_KEY }}
         run: python maak_excel.py
 
-      - name: Excel bestand opslaan in GitHub
+      - name: Excel opslaan als er nieuwe uitslagen zijn
         run: |
+          if [ -z "$(git status --porcelain gespeelde_wedstrijden.txt)" ]; then
+            echo "Geen nieuwe wedstrijden gespeeld, niets opgeslagen."
+            exit 0
+          fi
           git config user.name "Eredivisie Bot"
           git config user.email "bot@github.com"
-          git add Eredivisie_Live.xlsx
-          git diff --staged --quiet || git commit -m "Eredivisie bijgewerkt $(date '+%d-%m-%Y %H:%M')"
+          git add Eredivisie_Live.xlsx gespeelde_wedstrijden.txt
+          git commit -m "Eredivisie bijgewerkt $(date '+%d-%m-%Y %H:%M')"
+          git pull --rebase
           git push
