@@ -1,4 +1,4 @@
-import requests, os
+import requests, os, json
 from datetime import datetime
 from collections import Counter
 from openpyxl import Workbook
@@ -134,6 +134,24 @@ if api_ok:
         for m in wedstrijden)
     with open("gespeelde_wedstrijden.txt","w",encoding="utf-8") as f:
         f.write("\n".join(regels)+"\n")
+
+# ── Stand voor de webpagina (stand.json) ─────────────────────────
+# index.html leest dit bestand en toont de stand als tabel.
+# Vorm = uitslagen van de laatste 5 wedstrijden, oudste eerst.
+# Bewust geen tijdstip van de run erin: zo verandert het bestand
+# alleen als er echt iets nieuws is.
+if api_ok:
+    vorm={}
+    for m in sorted(wedstrijden,key=lambda m:m["utcDate"]):
+        th,tu=m["score"]["fullTime"]["home"],m["score"]["fullTime"]["away"]
+        if th is None or tu is None: continue
+        for team,voor,tegen in ((m["homeTeam"]["id"],th,tu),(m["awayTeam"]["id"],tu,th)):
+            vorm.setdefault(team,[]).append("W" if voor>tegen else "G" if voor==tegen else "V")
+    web=[dict(s,logo=t["team"].get("crest") or "",vorm=vorm.get(t["team"]["id"],[])[-5:])
+         for s,t in zip(live_stand,live_raw)]
+    with open("stand.json","w",encoding="utf-8") as f:
+        json.dump({"laatste_wedstrijd":max((m["utcDate"] for m in wedstrijden),default=""),
+                   "stand":web},f,ensure_ascii=False,indent=1)
 
 wb=Workbook()
 bij=datetime.now().strftime("%-d %B %Y om %H:%M")
