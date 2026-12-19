@@ -44,6 +44,7 @@
 558257 Telstar 1963 - SC Cambuur-Leeuwarden 2-2
 558258 ADO Den Haag - Fortuna Sittard 2-3
 558794 Telstar 1963 - Willem II Tilburg 2-0
+558800 SBV Excelsior - AZ 1-3
 558801 AFC Ajax - SC Cambuur-Leeuwarden 2-1
 558802 PEC Zwolle - SBV Excelsior 0-2
 558803 FC Groningen - Feyenoord Rotterdam 6-5

@@ -1,5 +1,5 @@
 {
- "laatste_wedstrijd": "2026-12-18T19:00:00Z",
+ "laatste_wedstrijd": "2026-12-19T15:30:00Z",
  "stand": [
   {
    "pos": 1,
@@ -84,21 +84,21 @@
   {
    "pos": 5,
    "naam": "AZ",
-   "g": 16,
-   "w": 8,
+   "g": 17,
+   "w": 9,
    "gl": 3,
    "v": 5,
-   "pnt": 27,
-   "voor": 31,
-   "tgn": 21,
-   "ds": 10,
+   "pnt": 30,
+   "voor": 34,
+   "tgn": 22,
+   "ds": 12,
    "logo": "https://crests.football-data.org/682.png",
    "vorm": [
     "W",
-    "W",
     "G",
     "V",
-    "V"
+    "V",
+    "W"
    ]
   },
   {
@@ -183,26 +183,6 @@
   },
   {
    "pos": 10,
-   "naam": "SBV Excelsior",
-   "g": 15,
-   "w": 6,
-   "gl": 2,
-   "v": 7,
-   "pnt": 20,
-   "voor": 22,
-   "tgn": 31,
-   "ds": -9,
-   "logo": "https://crests.football-data.org/670.png",
-   "vorm": [
-    "V",
-    "V",
-    "W",
-    "W",
-    "W"
-   ]
-  },
-  {
-   "pos": 11,
    "naam": "Go Ahead Eagles",
    "g": 16,
    "w": 5,
@@ -217,6 +197,26 @@
     "W",
     "V",
     "V",
+    "W",
+    "V"
+   ]
+  },
+  {
+   "pos": 11,
+   "naam": "SBV Excelsior",
+   "g": 16,
+   "w": 6,
+   "gl": 2,
+   "v": 8,
+   "pnt": 20,
+   "voor": 23,
+   "tgn": 34,
+   "ds": -11,
+   "logo": "https://crests.football-data.org/670.png",
+   "vorm": [
+    "V",
+    "W",
+    "W",
     "W",
     "V"
    ]
