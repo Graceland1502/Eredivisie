@@ -1,5 +1,5 @@
 {
- "laatste_wedstrijd": "2026-12-19T15:30:00Z",
+ "laatste_wedstrijd": "2026-12-19T17:45:00Z",
  "stand": [
   {
    "pos": 1,
@@ -44,11 +44,11 @@
   {
    "pos": 3,
    "naam": "SC Heerenveen",
-   "g": 16,
+   "g": 17,
    "w": 10,
-   "gl": 3,
+   "gl": 4,
    "v": 3,
-   "pnt": 33,
+   "pnt": 34,
    "voor": 34,
    "tgn": 19,
    "ds": 15,
@@ -124,20 +124,20 @@
   {
    "pos": 7,
    "naam": "Fortuna Sittard",
-   "g": 16,
+   "g": 17,
    "w": 6,
    "gl": 6,
-   "v": 4,
+   "v": 5,
    "pnt": 24,
-   "voor": 22,
-   "tgn": 23,
-   "ds": -1,
+   "voor": 23,
+   "tgn": 25,
+   "ds": -2,
    "logo": "https://crests.football-data.org/1920.png",
    "vorm": [
-    "G",
     "W",
     "V",
     "G",
+    "V",
     "V"
    ]
   },
@@ -244,11 +244,11 @@
   {
    "pos": 13,
    "naam": "FC Utrecht",
-   "g": 16,
+   "g": 17,
    "w": 5,
-   "gl": 3,
+   "gl": 4,
    "v": 8,
-   "pnt": 18,
+   "pnt": 19,
    "voor": 28,
    "tgn": 44,
    "ds": -16,
@@ -283,6 +283,26 @@
   },
   {
    "pos": 15,
+   "naam": "Sparta Rotterdam",
+   "g": 16,
+   "w": 4,
+   "gl": 4,
+   "v": 8,
+   "pnt": 16,
+   "voor": 26,
+   "tgn": 40,
+   "ds": -14,
+   "logo": "https://crests.football-data.org/6806.png",
+   "vorm": [
+    "V",
+    "V",
+    "G",
+    "V",
+    "W"
+   ]
+  },
+  {
+   "pos": 16,
    "naam": "Telstar 1963",
    "g": 17,
    "w": 3,
@@ -299,26 +319,6 @@
     "G",
     "V",
     "W"
-   ]
-  },
-  {
-   "pos": 16,
-   "naam": "Sparta Rotterdam",
-   "g": 15,
-   "w": 3,
-   "gl": 4,
-   "v": 8,
-   "pnt": 13,
-   "voor": 24,
-   "tgn": 39,
-   "ds": -15,
-   "logo": "https://crests.football-data.org/6806.png",
-   "vorm": [
-    "W",
-    "V",
-    "V",
-    "G",
-    "V"
    ]
   },
   {
