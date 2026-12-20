@@ -1,5 +1,5 @@
 {
- "laatste_wedstrijd": "2026-12-19T17:45:00Z",
+ "laatste_wedstrijd": "2026-12-19T20:00:00Z",
  "stand": [
   {
    "pos": 1,
@@ -58,7 +58,7 @@
     "W",
     "W",
     "W",
-    "W"
+    "G"
    ]
   },
   {
@@ -255,10 +255,10 @@
    "logo": "https://crests.football-data.org/676.png",
    "vorm": [
     "V",
-    "V",
     "W",
     "V",
-    "W"
+    "W",
+    "G"
    ]
   },
   {
