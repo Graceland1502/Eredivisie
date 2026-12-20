@@ -43,8 +43,13 @@
 558256 SC Heerenveen - AZ 2-3
 558257 Telstar 1963 - SC Cambuur-Leeuwarden 2-2
 558258 ADO Den Haag - Fortuna Sittard 2-3
+558792 SC Cambuur-Leeuwarden - FC Groningen 1-2
 558793 Fortuna Sittard - Sparta Rotterdam 1-2
 558794 Telstar 1963 - Willem II Tilburg 2-0
+558795 PSV - PEC Zwolle 1-0
+558796 Go Ahead Eagles - AFC Ajax 0-0
+558797 Feyenoord Rotterdam - FC Twente '65 1-4
+558798 NEC - ADO Den Haag 3-0
 558799 FC Utrecht - SC Heerenveen 0-0
 558800 SBV Excelsior - AZ 1-3
 558801 AFC Ajax - SC Cambuur-Leeuwarden 2-1
