@@ -143,6 +143,26 @@
   },
   {
    "pos": 8,
+   "naam": "NEC",
+   "g": 17,
+   "w": 6,
+   "gl": 5,
+   "v": 6,
+   "pnt": 23,
+   "voor": 28,
+   "tgn": 26,
+   "ds": 2,
+   "logo": "https://crests.football-data.org/1915.png",
+   "vorm": [
+    "W",
+    "V",
+    "V",
+    "W",
+    "W"
+   ]
+  },
+  {
+   "pos": 9,
    "naam": "FC Groningen",
    "g": 16,
    "w": 5,
@@ -158,26 +178,6 @@
     "V",
     "G",
     "G",
-    "W"
-   ]
-  },
-  {
-   "pos": 9,
-   "naam": "NEC",
-   "g": 16,
-   "w": 5,
-   "gl": 5,
-   "v": 6,
-   "pnt": 20,
-   "voor": 25,
-   "tgn": 26,
-   "ds": -1,
-   "logo": "https://crests.football-data.org/1915.png",
-   "vorm": [
-    "W",
-    "V",
-    "V",
-    "W",
     "W"
    ]
   },
@@ -324,14 +324,14 @@
   {
    "pos": 17,
    "naam": "ADO Den Haag",
-   "g": 15,
+   "g": 16,
    "w": 2,
    "gl": 4,
-   "v": 9,
+   "v": 10,
    "pnt": 10,
    "voor": 19,
-   "tgn": 32,
-   "ds": -13,
+   "tgn": 35,
+   "ds": -16,
    "logo": "https://crests.football-data.org/680.png",
    "vorm": [
     "V",
